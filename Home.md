@@ -21,7 +21,7 @@ Welcome to the 44643Sec02Team01SpringProjectFinal2024 wiki!
 3.	Conduct testing, debugging, and troubleshooting to ensure the application's functionality and performance.
 4.	Optimize code for efficiency and scalability, considering both frontend and backend aspects.
 
-#### 2.	Prameela Pathuri
+#### 3.	Prameela Pathuri
 
    **Role:** Full stack developer (Responsible for both frontend and backend development)
    
