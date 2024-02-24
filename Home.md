@@ -31,3 +31,9 @@ Welcome to the 44643Sec02Team01SpringProjectFinal2024 wiki!
 3.	Conduct testing, debugging, and troubleshooting to ensure the application's functionality and performance.
 4.	Optimize code for efficiency and scalability, considering both frontend and backend aspects.
 
+**Technologies to be used**
+
+1. Xcode ( IDE)
+2. Swift (Programming Language)
+3. Scenekit/Spritekit (Apple frameworks for designing)
+
