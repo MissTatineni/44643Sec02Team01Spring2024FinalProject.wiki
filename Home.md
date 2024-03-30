@@ -52,8 +52,15 @@ Welcome to the 44643Sec02Team01SpringProjectFinal2024 wiki!
 3. Explore Content: Browse through the science, social studies, and math sections to discover lessons and quizzes tailored to your needs.
 4. Play Games: Head to the Games Zone to have fun while learning.
 5. Track Progress: Monitor your progress and performance in each subject area to see how you're improving over time.
+6. 
 
 ### Requirements
 - Compatible with iOS devices running iOS 12.0 and later.
 - Requires an internet connection for accessing content and syncing progress.
+
+### Advantages
+
+- Personalized learning experience.
+- Comprehensive course offerings.
+- Access to learning resources.
 
