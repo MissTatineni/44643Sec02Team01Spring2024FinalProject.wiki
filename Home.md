@@ -52,7 +52,7 @@ Welcome to the 44643Sec02Team01SpringProjectFinal2024 wiki!
 3. Explore Content: Browse through the science, social studies, and math sections to discover lessons and quizzes tailored to your needs.
 4. Play Games: Head to the Games Zone to have fun while learning.
 5. Track Progress: Monitor your progress and performance in each subject area to see how you're improving over time.
-6. 
+6. Game zone: It appears to be an area where students can play various educational games as a fun way to review classroom material.
 
 ### Requirements
 - Compatible with iOS devices running iOS 12.0 and later.
